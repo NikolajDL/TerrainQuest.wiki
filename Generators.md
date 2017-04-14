@@ -1,5 +1,3 @@
-# Generators
-
 Generators are classes that implements the `IGenerator` interface and are used to generate `HeightMap`s. Generators are usually added to the `GeneratorNode` so it can be used in the terrain generation graph structure. 
 
 There are currently different types of generators built into TerrainQuest. These are shape generators and noise generators. More might be added later. 
