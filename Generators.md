@@ -16,8 +16,10 @@ There are currently different types of generators built into TerrainQuest. These
 * **SimplexNoiseGenerator** Generates a heightmap using the OpenSimplex noise generation algorithm.
 * **DSNoiseGenerator** Generates a heightmap using the Diamond Square fractal algorithm. This generated map doesn't tile well, since the Diamond Square algorithm only works on square maps with dimensions that are powers of two. To overcome the size limitations, the `DSNoiseGenerator` crops the generated map to the expected dimensions, thus making tiling impossible.
 * **FSBSimplexNoiseGenerator** Generates a heightmap using a Fractional Brownian Motion-like algorithm with OpenSimplex noise. It runs the OpenSimplex algorithm over multiple iterations for each point, decreasing the frequency at each iteration, thus creating a fractional noise map. The end result is comparable to Diamond Square noise without the tiling limitations. 
+* **VoronoiNoiseGenerator** Generates a heightmap using Voronoi noise and squared distance to determine height. 
 
 ![WhiteNoiseGenerator](http://i.imgur.com/cZseCNv.png)
 ![SimplexNoiseGenerator](http://i.imgur.com/890y8vW.png)
 ![DSNoiseGenerator](http://i.imgur.com/MomFPve.png)
 ![FSBSimplexNoiseGenerator](http://i.imgur.com/buqi90J.png)
+![VoronoiNoiseGenerator](http://i.imgur.com/P1mB6of.png)
