@@ -4,7 +4,7 @@ Effects are used to apply certain image effects, such as brightness, contrast, g
 
 The effect samples below use the following generated base image.
 
-| Source A | 
+| Source | 
 | ------------- | 
 | ![](http://i.imgur.com/WL4ElUL.png) | 
 
@@ -17,11 +17,57 @@ var sourceNode = new GeneratorNode(source);
 
 ### Brightness
 
+![](http://i.imgur.com/badSAvF.png)
+
+In this sample, 20% (0.2d) brightness is applied to the source image. A value of zero would simply result in the source image and a negative value would reduce the brightness.
+
 ```CSharp
-var effect = new BrightnessEffect(0.1d);
+var effect = new BrightnessEffect(0.2d);
 var effectNode = new ImageEffectNode(sourceNode, effect);
 ``` 
 
-In this sample, 10% brightness is applied to the source image.
+### Contrast
 
-![](http://i.imgur.com/WL4ElUL.png)
+![](http://i.imgur.com/9UtffJi.png)
+
+In this sample, a contrast modifier of 100 is applied to the source image. As with the brightness effect, a value of zero results in the source image and a negative value results in a low contrast height map image.
+
+```CSharp
+var effect = new ContrastEffect(100d);
+var effectNode = new ImageEffectNode(sourceNode, effect);
+``` 
+
+### Gamma
+
+![](http://i.imgur.com/tK2yBfI.png)
+
+In this sample, a gamma modifier of 2 is applied to the source image. The gamma value must be larger than zero and a value of 1 results in the source image. 
+
+```CSharp
+var effect = new GammaEffect(2d);
+var effectNode = new ImageEffectNode(sourceNode, effect);
+``` 
+
+### Intensity
+
+![](http://i.imgur.com/OwDEbeL.png)
+
+In this sample, 50% (0.5) intensity is applied to the source image, meaning each height value of the height map is reduced to 50%. An intensity of one would result in the source image while an intensity of zero would result in a completely black image.
+
+```CSharp
+var effect = new IntensityEffect(0.5d);
+var effectNode = new ImageEffectNode(sourceNode, effect);
+``` 
+
+### Invert
+
+![](http://i.imgur.com/jgUr9kd.png)
+
+In this sample, the source image have been inverted.
+
+```CSharp
+var effect = new InvertEffect();
+var effectNode = new ImageEffectNode(sourceNode, effect);
+``` 
+
+
