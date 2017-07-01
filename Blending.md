@@ -97,4 +97,4 @@ var blendNode = new BlendingNode( BlendModes.Difference);
 
 | Result | Blend function |
 | ------------- | ------------- |
-| ![](http://i.imgur.com/A3Vefds.png) | `result = a > b ? b - a : a - b´ |
+| ![](http://i.imgur.com/A3Vefds.png) | `result = a > b ? b - a : a - b` |
