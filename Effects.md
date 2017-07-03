@@ -74,7 +74,7 @@ var effectNode = new ImageEffectNode(sourceNode, effect);
 
 ![](http://i.imgur.com/2D2qIG5.png)
 
-In this sample, the source image have been blurred using a Gaussian kernel with deviation 10 and a radius calculated from this deviation (deviation * 3 * 2 + 1 = 61 radius). 
+In this sample, the source image have been blurred using a Gaussian kernel with deviation 10 and a radius calculated from this deviation (deviation * 3 * 2 + 1 = 61 radius). Alternatively the radius can be passed in as the second constructor argument.
 
 The algorithm uses discrete convolution in two passes, with a 1-dimensional kernel instead of the tradition 2-dimensional, to save computation. First pass blurs horizontally while second pass blurs vertically. 
 
